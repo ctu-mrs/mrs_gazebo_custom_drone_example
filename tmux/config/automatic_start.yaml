@@ -1,5 +1,5 @@
-# A timeout between the takeoff being triggered and the UAV actually taking off
-# while the timeout is counting down, the takeoff can be aborted by switching off
-# the offboard mode.
-# default = 5 sec
-safety_timeout: 1.0 # [s]
+mrs_uav_autostart:
+
+  # Countdown between the UAV entering offboard and the takeoff being triggered.
+  # While it is counting down, the takeoff can be aborted by switching off the offboard mode.
+  takeoff_countdown: 1.0 # [s]
